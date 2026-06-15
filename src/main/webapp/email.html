@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup page</title>
+    <link rel="stylesheet" href="email.css">
+    <style>
+    #btn{
+    	background-color: rgba(255, 0, 0, 1);
+    border: none;
+    border-radius: 6px;
+    width: 100%;
+    max-width: 33vw;
+    padding: 10px;
+    font-size: 26px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 24px;
+    cursor: pointer;
+    font-weight: 700;
+    font-family: inherit;
+    }
+    #btn:hover{
+    background-color: rgba(246, 7, 7, 0.763);
+    }
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+        <img src="logo.svg" alt="netflix logo" id="img">
+        <a href="signin.html" id="sign">Sign in</a>
+    </div>
+    <hr>
+
+    <div class="content"> 
+        <img src="connector.png" alt="connector"><br><br>
+
+        <b>Step 1 of 1</b>
+        <h1>Finish setting up your account</h1>
+        <div id="para">
+            Create a username and password to use with your Netflix account. We'll ask for your name so we
+            can personalize your experience.
+        </div>
+
+        <div class="form-container">
+            <form action="register.jsp" method="post">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" required placeholder="Choose a username">
+
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required placeholder="Your full name">
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required placeholder="Create a password">
+					
+				<label for="password">Confirm Password</label>
+                <input type="password" id="confirm" name="confirmpassword" required placeholder="Confirm password">
+				
+				<p id="error"></p>
+				
+                <button type="submit" id="btn">Create Account</button>
+            </form>
+        </div>
+    </div>
+    <div class="footer">
+
+        <p>Questions?Call 000-800-919-1743 (Toll-Free)</p>
+        <div class="links">
+            <span>
+                <a href="/" id="list">FAQ</a>
+                <a href="/" id="list">Cookie Preferences</a>
+            </span>
+            <span>
+                <a href="" id="list">Help Center</a>
+                <a href="/" id="list">Corporate Information</a>
+            </span>
+            <span>
+                <a href="/" id="list">Terms of Use</a></span>
+            <span><a href="/" id="list">Privacy</a></span>
+            <br><br><br>
+        </div>
+        <select>
+            <option value="English">English</option>
+            <option value="Hindi">Hindi</option>
+        </select>
+    </div>
+</body>
+<script>
+const form = document.querySelector("form");
+const password = document.querySelector("#password");
+const confirm = document.querySelector("#confirm");
+const error = document.querySelector("#error");
+
+form.addEventListener("submit", function(e){
+
+    
+    error.textContent = "";
+
+    if(password.value.length < 6){
+        e.preventDefault();
+        error.textContent = "Password must be at least 6 characters";
+        error.style.color = "red";
+        return;
+    }
+
+    if(password.value !== confirm.value){
+        e.preventDefault();
+        error.textContent = "Passwords do not match";
+        error.style.color = "red";
+        return;
+    }
+});
+</script>
+</html>

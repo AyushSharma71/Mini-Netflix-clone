@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netflix - Sign In</title>
+    <link rel="stylesheet" href="signin.css" />
+</head>
+
+<body>
+    <div class="navbar">
+        <img src="logo.svg" alt="netflix logo" id="img">
+        <a href="email.html" id="sign">Sign up</a>
+    </div>
+    <hr>
+
+    <div class="content">
+        <img src="connector.png" alt="connector"><br><br>
+
+     
+        <h1>Sign in to your account</h1>
+        <div id="para">
+            Enter your username and password to access your Netflix account.
+        </div>
+
+        <div class="form-container">
+            <form action="signin.jsp" method="post">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" required placeholder="username">
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" minlength="6" required placeholder="Password">
+                <div id="btn">
+                    <button type="submit" class="submit-btn">Sign In</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="footer">
+
+        <p>Questions? Call 000-800-919-1743 (Toll-Free)</p>
+        <div class="links">
+            <span>
+                <a href="/" id="list">FAQ</a>
+                <a href="/" id="list">Cookie Preferences</a>
+            </span>
+            <span>
+                <a href="" id="list">Help Center</a>
+                <a href="/" id="list">Corporate Information</a>
+            </span>
+            <span>
+                <a href="/" id="list">Terms of Use</a></span>
+            <span><a href="/" id="list">Privacy</a></span>
+            <br><br><br>
+        </div>
+        <select>
+            <option value="English">English</option>
+            <option value="Hindi">Hindi</option>
+        </select>
+    </div>
+
+</body>
+
+</html>
